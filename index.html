@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Based Drone Surveillance and Object Detection System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">
+            🚁 <span>DRONE</span> SURVEILLANCE SYSTEM
+        </div>
+
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#project">Project</a>
+            <a href="#video">Demo</a>
+            <a href="#technology">Technology</a>
+        </nav>
+
+        <div class="status">
+            <span class="status-dot"></span>
+            SYSTEM ONLINE
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <p class="tag">AUTONOMOUS SYSTEM</p>
+
+            <h1>
+                AI Based Drone Surveillance and
+                <span>Object Detection System</span>
+            </h1>
+
+            <p class="description">
+                An intelligent drone-based surveillance platform designed
+                for autonomous navigation, real-time object detection,
+                telemetry monitoring and aerial security.
+            </p>
+
+            <div class="buttons">
+                <a href="#dashboard" class="btn primary">
+                    View Dashboard
+                </a>
+
+                <a href="#video" class="btn secondary">
+                    Watch Demo
+                </a>
+            </div>
+
+        </div>
+
+        <div class="hero-card">
+
+            <div class="drone-icon">🚁</div>
+
+            <h3>MISSION STATUS</h3>
+
+            <div class="mission-status">
+                <span></span>
+                ACTIVE
+            </div>
+
+            <div class="mission-info">
+                <div>
+                    <small>Altitude</small>
+                    <strong id="heroAltitude">120 m</strong>
+                </div>
+
+                <div>
+                    <small>Speed</small>
+                    <strong id="heroSpeed">10.4 m/s</strong>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- DASHBOARD -->
+    <section id="dashboard" class="section">
+
+        <div class="section-heading">
+            <p>REAL-TIME MONITORING</p>
+            <h2>Mission Dashboard</h2>
+        </div>
+
+        <div class="dashboard-grid">
+
+            <!-- TELEMETRY -->
+            <div class="dashboard-card">
+
+                <div class="card-title">
+                    <span>📡</span>
+                    <h3>Live Telemetry</h3>
+                </div>
+
+                <div class="telemetry-grid">
+
+                    <div class="metric">
+                        <span>Altitude</span>
+                        <strong id="altitude">120 m</strong>
+                    </div>
+
+                    <div class="metric">
+                        <span>Speed</span>
+                        <strong id="speed">10.4 m/s</strong>
+                    </div>
+
+                    <div class="metric">
+                        <span>Battery</span>
+                        <strong id="battery">87%</strong>
+                    </div>
+
+                    <div class="metric">
+                        <span>GPS</span>
+                        <strong id="gps">LOCKED</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- OBJECT DETECTION -->
+            <div class="dashboard-card">
+
+                <div class="card-title">
+                    <span>🎯</span>
+                    <h3>Object Detection</h3>
+                </div>
+
+                <div class="detection">
+
+                    <div class="detection-number" id="objectCount">
+                        3
+                    </div>
+
+                    <div>
+                        <strong>Objects Detected</strong>
+
+                        <p>
+                            AI-powered computer vision
+                            monitoring the surveillance area.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="objects">
+
+                    <span>👤 Person</span>
+                    <span>🚗 Vehicle</span>
+                    <span>👤 Person</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- NAVIGATION -->
+            <div class="dashboard-card">
+
+                <div class="card-title">
+                    <span>🧭</span>
+                    <h3>Autonomous Navigation</h3>
+                </div>
+
+                <div class="navigation">
+
+                    <div class="compass">
+                        N
+                    </div>
+
+                    <div>
+                        <p>Flight Direction</p>
+                        <strong id="direction">NORTH</strong>
+                    </div>
+
+                </div>
+
+                <div class="progress">
+                    <div></div>
+                </div>
+
+                <small>Mission Progress: 85%</small>
+
+            </div>
+
+
+            <!-- SYSTEM -->
+            <div class="dashboard-card">
+
+                <div class="card-title">
+                    <span>⚙️</span>
+                    <h3>System Status</h3>
+                </div>
+
+                <ul class="system-list">
+
+                    <li>
+                        <span>Flight Controller</span>
+                        <b>ONLINE</b>
+                    </li>
+
+                    <li>
+                        <span>GPS Module</span>
+                        <b>ONLINE</b>
+                    </li>
+
+                    <li>
+                        <span>Computer Vision</span>
+                        <b>ACTIVE</b>
+                    </li>
+
+                    <li>
+                        <span>Telemetry</span>
+                        <b>CONNECTED</b>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- VIDEO -->
+    <section id="video" class="section video-section">
+
+    <div class="section-heading">
+        <p>PROJECT DEMONSTRATION</p>
+        <h2>Vehicle Detection Demo</h2>
+    </div>
+
+    <div class="video-container">
+
+        <video autoplay loop muted playsinline style="width: 100%; height: auto;">
+            <source src="final_drone_video(1).mp4" type="video/mp4">
+            Your browser dose not support the video tag.
+            </video>
+
+    </div>
+
+</section>
+
+</section>
+    
+</video>
+
+            <div class="video-info">
+
+                <div>
+                    <span>●</span>
+                    DEMO VIDEO
+                </div>
+
+                <div>
+                    MP4 • 7.1 MB
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECT DETAILS -->
+    <section id="project" class="section">
+
+        <div class="section-heading">
+            <p>ABOUT THE PROJECT</p>
+            <h2>How The System Works</h2>
+        </div>
+
+        <div class="features">
+
+            
+
+            <div class="feature">
+                <div class="feature-icon">👁️</div>
+                <h3>Object Detection</h3>
+                <p>
+                    Computer vision analyzes camera footage
+                    to identify objects in real time.
+                </p>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">📊</div>
+                <h3>Live Telemetry</h3>
+                <p>
+                    Flight information such as altitude,
+                    speed and battery status can be monitored.
+                </p>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">🗺️</div>
+                <h3>Mission Monitoring</h3>
+                <p>
+                    Mission progress and navigation information
+                    are presented through the dashboard.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- TECHNOLOGY -->
+    <section id="technology" class="section technology-section">
+
+        <div class="section-heading">
+            <p>TECHNOLOGY STACK</p>
+            <h2>Built With</h2>
+        </div>
+
+        <div class="tech-list">
+
+            <span>Python</span>
+            <span>OpenCV</span>
+            <span>GPS</span>
+            <span>Computer Vision</span>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h3>🚁AI Based Drone Surviellance and Object Detection System</h3>
+
+        <p>
+            Intelligent aerial monitoring and autonomous surveillance.
+        </p>
+
+        <p class="copyright">
+            © 2026 Drone Surveillance Project
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
